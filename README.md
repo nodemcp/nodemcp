@@ -10,6 +10,8 @@ Remote, OAuth-protected MCP access to authorized **Linux**, **Windows** and supp
 
 [Website](https://nodemcp.dev/?utm_source=github&utm_medium=referral&utm_campaign=public_docs) · [Quickstart](https://nodemcp.dev/quickstart/?utm_source=github&utm_medium=referral&utm_campaign=public_docs) · [Documentation](https://nodemcp.dev/docs/?utm_source=github&utm_medium=referral&utm_campaign=public_docs) · [Real Linux demo](https://nodemcp.dev/demo/?utm_source=github&utm_medium=referral&utm_campaign=public_docs) · [Start free trial](https://app.nodemcp.dev/devices/signup)
 
+[![NodeMCP MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/dev.nodemcp/nodemcp/badges/score.svg)](https://glama.ai/mcp/connectors/dev.nodemcp/nodemcp)
+
 </div>
 
 ---
