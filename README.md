@@ -8,7 +8,7 @@
 
 Remote, OAuth-protected MCP access to authorized **Linux**, **Windows** and supported **Intel macOS** devices. Your device agent initiates an outbound connection to the NodeMCP gateway — no additional inbound management ports or reverse tunnels to configure.
 
-[Website](https://nodemcp.dev/) · [Quickstart](https://nodemcp.dev/quickstart/) · [Documentation](https://nodemcp.dev/docs/) · [Real Linux demo](https://nodemcp.dev/demo/) · [Start free trial](https://app.nodemcp.dev/devices/signup)
+[Website](https://nodemcp.dev/?utm_source=github&utm_medium=referral&utm_campaign=public_docs) · [Quickstart](https://nodemcp.dev/quickstart/?utm_source=github&utm_medium=referral&utm_campaign=public_docs) · [Documentation](https://nodemcp.dev/docs/?utm_source=github&utm_medium=referral&utm_campaign=public_docs) · [Real Linux demo](https://nodemcp.dev/demo/?utm_source=github&utm_medium=referral&utm_campaign=public_docs) · [Start free trial](https://app.nodemcp.dev/devices/signup)
 
 </div>
 
