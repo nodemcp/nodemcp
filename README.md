@@ -78,6 +78,11 @@ Find NodeMCP in the official MCP Registry and independent MCP directories.
 - [MCP Servers](https://mcpservers.org/servers/nodemcp-dev-remote-mcp-server) — hosted MCP server listing.
 - [MCP Harbor](https://mcpharbor.app/tools/registry-dev-nodemcp-nodemcp/) — server directory listing.
 - [MCP Lantern](https://mcplantern.com/server/sub_02a04364e2c0) — remote MCP server listing.
+- [Every MCP](https://everymcp.ai/servers/dev.nodemcp/nodemcp) — indexed server listing.
+- [ProtoGrid](https://protogrid.dev/servers/dev.nodemcp/nodemcp) — indexed server listing.
+- [VerifyMCP](https://verifymcp.io/servers/dev-nodemcp-nodemcp/mcp) — indexed server listing.
+- [Ext Ops](https://extops.dev/plugins/mcp/dev.nodemcp/nodemcp) — indexed server listing.
+- [FindMCP.dev](https://findmcp.dev/servers/dev-nodemcp-nodemcp) — indexed server listing.
 
 Directory inclusion does not imply endorsement, security certification or unrestricted access. NodeMCP requires authentication and device authorization.
 
