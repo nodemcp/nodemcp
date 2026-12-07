@@ -88,6 +88,7 @@ Find NodeMCP in the official MCP Registry and independent MCP directories.
 - [FindMCP.dev](https://findmcp.dev/servers/dev-nodemcp-nodemcp) — indexed server listing.
 - [PickAPlugin](https://pickaplugin.com/p/nodemcp) — hosted MCP server listing.
 - [Agentage MCP Catalog](https://catalog.agentage.io/mcp/dev-nodemcp-nodemcp) — registry-indexed server listing.
+- [Agents Index](https://agentsindex.org/agents/dev-nodemcp-nodemcp/) — verified remote MCP listing in Cloud & DevOps.
 
 Directory inclusion does not imply endorsement, security certification or unrestricted access. NodeMCP requires authentication and device authorization.
 
