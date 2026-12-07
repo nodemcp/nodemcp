@@ -65,6 +65,7 @@ You can also explore [Linux server troubleshooting](https://nodemcp.dev/use-case
 
 - [Docs index](docs/README.md) · [Supported platforms](docs/platforms.md) · [MCP connection](docs/connection.md)
 - [Security model](docs/security.md) · [Practical workflows](docs/workflows.md)
+- [LM Studio remote MCP setup](https://nodemcp.dev/blog/lm-studio-remote-mcp-local-ai/?utm_source=github&utm_medium=referral&utm_campaign=public_docs) — local model configuration, OAuth and device authorization.
 - [Support](SUPPORT.md) · [Report a security concern](SECURITY.md)
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/dev.nodemcp%2Fnodemcp/versions/latest)
 
